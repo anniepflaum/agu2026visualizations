@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GNEISS | AGU 2026 Visualizations</title>
+<style>
+:root { --green:#00693e; --light:#c4d6a4; --bg:#f4f7f5; --ink:#202a25; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; font-family:serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+header { background:var(--green); color:white; text-align:center; padding:36px 20px 30px; border-bottom:7px solid var(--light); }
+.eyebrow { font-size:.78rem; letter-spacing:.12em; text-transform:uppercase; }
+h1 { font-weight:normal; font-size:clamp(1.5rem,4vw,2.3rem); line-height:1.25; max-width:950px; margin:16px auto; }
+header p { margin:8px 0; }
+main { max-width:1000px; margin:auto; padding:22px 16px 36px; }
+nav { display:flex; flex-wrap:wrap; gap:8px; margin:18px 0 28px; }
+nav a,.poster-link { display:inline-block; background:#e3ecda; color:#005531; padding:8px 12px; border-radius:5px; text-decoration:none; font-size:.88rem; }
+nav a:hover,.poster-link:hover { text-decoration:underline; }
+section { background:white; border:1px solid #dce5de; border-radius:10px; margin-bottom:22px; padding:clamp(14px,3vw,24px); scroll-margin-top:16px; }
+.figure { color:var(--green); font-size:.78rem; font-weight:bold; letter-spacing:.08em; text-transform:uppercase; margin:0 0 4px; }
+h2 { color:var(--green); font-size:clamp(1.15rem,3vw,1.5rem); line-height:1.3; margin:0 0 12px; }
+video { display:block; width:100%; max-height:75vh; background:#101511; border-radius:5px; }
+.caption { margin:12px 0 0; font-size:.95rem; }
+.video-link { display:inline-block; margin-top:8px; font-size:.85rem; color:#00693e; }
+footer { background:var(--green); color:white; padding:24px 16px; text-align:center; font-size:.9rem; }
+footer a { color:white; }
+@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+</style>
+</head>
+<body>
+<header>
+<p class="eyebrow">Dartmouth College | Lynch Rocket Lab</p>
+<h1>Reconstruction of an Ionospheric Plasma Density Volume for the 2026 Auroral GNEISS Sounding Rocket Mission</h1>
+<p>Annie Pflaum and co-authors</p>
+<p>Supplementary Visualizations</p>
+</header>
+<main>
+<p>Explore the time evolution of the figures from our AGU 2026 poster.</p>
+<a class="poster-link" href="AGU26%20poster.pdf">View the full poster (PDF)</a>
+<nav aria-label="Jump to a visualization">
+<a href="#flight">Fig. 1: GNEISS 3D visualization</a>
+<a href="#asi">Fig. 7: ASI maps</a>
+<a href="#precipitation">Figs. 4 &amp; 5: Q and E₀</a>
+<a href="#density">Fig. 6: Density cuts</a>
+<a href="#flow">Fig. 10: Featherplot</a>
+<a href="#los">Fig. 11: 398/ARC Line of sight</a>
+</nav>
+<section id="flight">
+<p class="figure">Figure 1</p>
+<h2>3D Flight Paths and Lattice Geometry</h2>
+<video controls muted loop playsinline preload="metadata" aria-label="3D flight paths and Lattice geometry"><source src="videos/anim_default.mp4" type="video/mp4">Your browser does not support embedded video.</video>
+<p class="caption">Three-dimensional visualization of rockets 397 and 398, their trajectories, the green auroral layer, Lattice ground based receivers and lines of sight. Lattice visualization: Alexandra Lipshutz, Dartmouth College.</p>
+<a class="video-link" href="videos/anim_default.mp4">Open video directly</a>
+</section>
+<section id="asi">
+<p class="figure">Figure 7</p>
+<h2>Merged Map of All-Sky Imagery</h2>
+<video controls muted loop playsinline preload="metadata" aria-label="Merged green-line all-sky imagery"><source src="videos/950-1030_asi_maps.mp4" type="video/mp4">Your browser does not support embedded video.</video>
+<p class="caption">Mapped 557.7 nm auroral imagery from Arctic Village (ARV), Venetie (VEE), and Beaver (BVR), projected to assumed emission altitude (110 km) and merged using nearest-site ownership.</p>
+<a class="video-link" href="videos/950-1030_asi_maps.mp4">Open video directly</a>
+</section>
+<section id="precipitation">
+<p class="figure">Figures 4 &amp; 5</p>
+<h2>Total Precipitating Electron Energy Flux and Characteristic Energy</h2>
+<video controls muted loop playsinline preload="metadata" aria-label="Electron energy flux and characteristic energy maps"><source src="videos/950-1030_q_e0.mp4" type="video/mp4">Your browser does not support embedded video.</video>
+<p class="caption">Time-dependent maps of total precipitating electron energy flux (Q) and characteristic energy (E<sub>0</sub>), inferred from calibrated multispectral ASI observations using GLOW lookup tables and an assumed Maxwellian precipitation spectrum.</p>
+<a class="video-link" href="videos/950-1030_q_e0.mp4">Open video directly</a>
+</section>
+<section id="density">
+<p class="figure">Figure 6</p>
+<h2>GEMINI Electron Density Volume</h2>
+<video controls muted loop playsinline preload="metadata" aria-label="GEMINI electron density horizontal and vertical cuts"><source src="videos/950-1030_density_cuts.mp4" type="video/mp4">Your browser does not support embedded video.</video>
+<p class="caption">Time evolution of horizontal and vertical electron density cuts from the GEMINI model. The upper panels show the precipitation inputs (Q and E<sub>0</sub>); the remaining panels show modeled electron density at selected altitudes and magnetic longitudes.</p>
+<a class="video-link" href="videos/950-1030_density_cuts.mp4">Open video directly</a>
+</section>
+<section id="flow">
+<p class="figure">Figure 10</p>
+<h2>Featherplots Overlayed on Merged Maps</h2>
+<video controls muted loop playsinline preload="metadata" aria-label="Plasma flow featherplots over mapped auroral imagery"><source src="videos/950-1030_feathers.mp4" type="video/mp4">Your browser does not support embedded video.</video>
+<p class="caption">Featherplots of measured plasma flow along the GNEISS rocket trajectories, overlaid on merged 557.7 nm ASI imagery to relate in situ measurements to ASI observations.</p>
+<a class="video-link" href="videos/950-1030_feathers.mp4">Open video directly</a>
+</section>
+<section id="los">
+<p class="figure">Figure 11</p>
+<h2>Electron Density Along the ARC–398 Line of Sight</h2>
+<video controls muted loop playsinline preload="metadata" aria-label="Modeled electron density in the ARC to rocket 398 ray plane"><source src="videos/398_arc_los.mp4" type="video/mp4">Your browser does not support embedded video.</video>
+<p class="caption">Time-dependent slice of the GEMINI electron density volume in the plane connecting the Arctic Village (ARC) Lattice receiver and rocket 398. The red line represents the straight Cartesian ray; gray regions are outside the model domain. This geometry supports comparisons of modeled and observed total electron content (TEC).</p>
+<a class="video-link" href="videos/398_arc_los.mp4">Open video directly</a>
+</section>
+</main>
+<footer>
+<p>Dartmouth College | Lynch Rocket Lab | AGU 2026</p>
+<p>Contact: <a href="mailto:annette.k.pflaum.28@dartmouth.edu">annette.k.pflaum.28@dartmouth.edu</a></p>
+<a href="AGU26%20poster.pdf">View poster (PDF)</a>
+</footer>
+<script>
+// Pause other animations when a visitor starts playing a new one.
+const videos = document.querySelectorAll('video');
+videos.forEach(video => video.addEventListener('play', () => {
+    videos.forEach(other => { if (other !== video) other.pause(); });
+}));
+</script>
+</body>
+</html>
